@@ -225,4 +225,4 @@ Group=bluetooth
 
 ## 许可证
 
-MIT
+[MIT + No Capture License (MITNC-1.1)](LICENSE)
